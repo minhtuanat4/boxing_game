@@ -1,0 +1,6 @@
+{
+  "name": "BoxingGame.Combat.EditMode",
+  "references": ["BoxingGame.Foundation"],
+  "includePlatforms": ["Editor"],
+  "optionalUnityReferences": ["TestAssemblies"]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "BoxingGame.Netcode",
+  "rootNamespace": "BoxingGame",
+  "references": ["BoxingGame.Foundation", "Unity.Netcode.Runtime", "Unity.Collections", "Unity.Networking.Transport"],
+  "defineConstraints": ["BOXING_NGO"],
+  "versionDefines": [
+    {
+      "name": "com.unity.netcode.gameobjects",
+      "expression": "[3.3.1,4.0.0)",
+      "define": "BOXING_NGO"
+    }
+  ]
+}

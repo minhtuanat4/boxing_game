@@ -1,0 +1,7 @@
+{
+  "name": "BoxingGame.Foundation",
+  "rootNamespace": "BoxingGame",
+  "references": [
+    "Unity.InputSystem"
+  ]
+}

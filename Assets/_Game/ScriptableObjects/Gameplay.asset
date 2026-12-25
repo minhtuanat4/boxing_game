@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98d0dc9657024207968f27dffafe5d6a, type: 3}
+  m_Name: Gameplay
+  m_EditorClassIdentifier:
+  <Movement>k__BackingField: {fileID: 11400000, guid: 07696bd72f2d402cbcb43697972ab669, type: 2}
+  <Combat>k__BackingField: {fileID: 11400000, guid: 2830c581c116433f8f9de32bf373dc39, type: 2}
+  <Scoring>k__BackingField: {fileID: 11400000, guid: 010238543f2a43b58297b971a147922e, type: 2}
+  <Stun>k__BackingField: {fileID: 11400000, guid: 8c2ba9dee50f4b96acf10df0e73d4edf, type: 2}
+  <MatchRules>k__BackingField: {fileID: 11400000, guid: 2bfb2138b20f48e980871778a59b9f69, type: 2}
+  <Easy>k__BackingField: {fileID: 11400000, guid: dee38a16eaf645a0b3184417ae19fcad, type: 2}
+  <Normal>k__BackingField: {fileID: 11400000, guid: 6e00d37c6ca6434aa27da70ed095282c, type: 2}
+  <Hard>k__BackingField: {fileID: 11400000, guid: 9016acc1696b49028c77921f0f315a89, type: 2}
+  <Networking>k__BackingField: {fileID: 11400000, guid: 5aaf448c9a2c443d86bb4862d4bf338a, type: 2}

@@ -1,0 +1,5 @@
+{
+  "name": "BoxingGame.Combat.PlayMode",
+  "references": ["BoxingGame.Foundation"],
+  "optionalUnityReferences": ["TestAssemblies"]
+}
